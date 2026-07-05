@@ -1,0 +1,371 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Panel Administrador</title>
+
+<link rel="stylesheet" href="admin.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+<div class="logo">
+
+<i class="fas fa-pizza-slice"></i>
+
+<h2>Pizzería</h2>
+
+<p>Administrador</p>
+
+</div>
+
+<ul>
+
+<li class="active">
+
+<i class="fas fa-chart-line"></i>
+
+<span>Dashboard</span>
+
+</li>
+
+<li>
+
+<i class="fas fa-box"></i>
+
+<span>Productos</span>
+
+</li>
+
+<li>
+
+<i class="fas fa-cart-shopping"></i>
+
+<span>Pedidos</span>
+
+</li>
+
+<li>
+
+<i class="fas fa-users"></i>
+
+<span>Clientes</span>
+
+</li>
+
+<li>
+
+<i class="fas fa-chart-column"></i>
+
+<span>Ventas</span>
+
+</li>
+
+<li>
+
+<i class="fas fa-gear"></i>
+
+<span>Configuración</span>
+
+</li>
+
+<li id="cerrarSesion">
+
+<i class="fas fa-right-from-bracket"></i>
+
+<span>Cerrar sesión</span>
+
+</li>
+
+</ul>
+
+</aside>
+
+<!-- CONTENIDO -->
+
+<div class="contenido">
+
+<header>
+
+<h1>
+
+Panel de Administración
+
+</h1>
+
+<div class="usuario">
+
+<i class="fas fa-user-circle"></i>
+
+Administrador
+
+</div>
+
+</header>
+
+<!-- TARJETAS -->
+
+<section class="cards">
+
+<div class="card">
+
+<h3>
+
+Productos
+
+</h3>
+
+<h1 id="cantidadProductos">
+
+0
+
+</h1>
+
+</div>
+
+<div class="card">
+
+<h3>
+
+Pedidos
+
+</h3>
+
+<h1 id="cantidadPedidos">
+
+0
+
+</h1>
+
+</div>
+
+<div class="card">
+
+<h3>
+
+Ventas
+
+</h3>
+
+<h1>
+
+$0
+
+</h1>
+
+</div>
+
+<div class="card">
+
+<h3>
+
+Clientes
+
+</h3>
+
+<h1>
+
+0
+
+</h1>
+
+</div>
+
+</section>
+
+<!-- FORMULARIO -->
+
+<section class="panel">
+
+<h2>
+
+Agregar Producto
+
+</h2>
+
+<form id="productoForm">
+
+<div class="grupo">
+
+<label>
+
+Nombre
+
+</label>
+
+<input
+type="text"
+id="nombre"
+required>
+
+</div>
+
+<div class="grupo">
+
+<label>
+
+Precio
+
+</label>
+
+<input
+type="number"
+id="precio"
+required>
+
+</div>
+
+<div class="grupo">
+
+<label>
+
+Categoría
+
+</label>
+
+<select id="categoria">
+<option value="pizzas">Pizzas</option>
+<option value="pastas">Pastas</option>
+<option value="bebidas">Bebidas</option>
+<option value="postres">Postres</option>
+<option value="acompañamientos">Acompañamientos</option>
+
+</select>
+
+</div>
+
+<div class="grupo">
+
+<label>
+
+Descripción
+
+</label>
+
+<textarea
+id="descripcion"
+rows="4"></textarea>
+
+</div>
+
+<div class="grupo">
+
+<label>URL de la imagen</label>
+
+<input
+type="url"
+id="imagen"
+placeholder="https://ejemplo.com/pizza.jpg">
+
+</div>
+
+<button
+type="submit">
+
+Guardar Producto
+
+</button>
+
+</form>
+
+</section>
+
+<!-- TABLA PRODUCTOS -->
+
+<section class="panel">
+
+<h2>
+
+Lista de Productos
+
+</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Imagen</th>
+
+<th>Nombre</th>
+
+<th>Precio</th>
+
+<th>Categoría</th>
+
+<th>Acciones</th>
+
+</tr>
+
+</thead>
+
+<tbody id="tablaProductos">
+
+</tbody>
+
+</table>
+
+</section>
+
+<!-- TABLA PEDIDOS -->
+
+<section class="panel">
+
+<h2>
+
+Pedidos Recibidos
+
+</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Cliente</th>
+
+<th>Teléfono</th>
+
+<th>Dirección</th>
+
+<th>Total</th>
+
+<th>Estado</th>
+
+<th>Acciones</th>
+
+</tr>
+
+</thead>
+
+<tbody id="tablaPedidos">
+
+</tbody>
+
+</table>
+
+</section>
+
+</div>
+
+<script type="module" src="admin.js"></script>
+
+</body>
+
+</html>
+

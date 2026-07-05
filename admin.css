@@ -1,0 +1,680 @@
+
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#222;
+    display:flex;
+}
+
+/* ==========================
+   SIDEBAR
+========================== */
+
+.sidebar{
+
+    width:260px;
+
+    background:#111827;
+
+    min-height:100vh;
+
+    color:white;
+
+    position:fixed;
+
+    left:0;
+
+    top:0;
+
+}
+
+.logo{
+
+    text-align:center;
+
+    padding:30px 20px;
+
+    border-bottom:1px solid rgba(255,255,255,.1);
+
+}
+
+.logo i{
+
+    font-size:60px;
+
+    color:#ff9800;
+
+    margin-bottom:15px;
+
+}
+
+.logo h2{
+
+    font-size:24px;
+
+}
+
+.logo p{
+
+    color:#ccc;
+
+    margin-top:10px;
+
+}
+
+.sidebar ul{
+
+    list-style:none;
+
+    margin-top:30px;
+
+}
+
+.sidebar li{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:18px 25px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.sidebar li:hover{
+
+    background:#1f2937;
+
+}
+
+.sidebar li.active{
+
+    background:#ff9800;
+
+}
+
+.sidebar li i{
+
+    width:25px;
+
+    text-align:center;
+
+}
+
+/* ==========================
+   CONTENIDO
+========================== */
+
+.contenido{
+
+    margin-left:260px;
+
+    width:calc(100% - 260px);
+
+    padding:30px;
+
+}
+
+header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:30px;
+
+}
+
+header h1{
+
+    font-size:32px;
+
+}
+
+.usuario{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-size:18px;
+
+}
+
+.usuario i{
+
+    font-size:40px;
+
+    color:#ff9800;
+
+}
+
+/* ==========================
+   TARJETAS
+========================== */
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:20px;
+
+    margin-bottom:35px;
+
+}
+
+.card{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+
+}
+
+.card h3{
+
+    color:#666;
+
+    margin-bottom:10px;
+
+}
+
+.card h1{
+
+    color:#ff9800;
+
+    font-size:40px;
+
+}
+
+/* ==========================
+   PANEL
+========================== */
+
+.panel{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    margin-bottom:30px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+}
+
+.panel h2{
+
+    margin-bottom:20px;
+
+}
+
+/* ==========================
+   FORMULARIO
+========================== */
+
+.grupo{
+
+    display:flex;
+
+    flex-direction:column;
+
+    margin-bottom:18px;
+
+}
+
+.grupo label{
+
+    margin-bottom:8px;
+
+    font-weight:bold;
+
+}
+
+.grupo input,
+.grupo textarea,
+.grupo select{
+
+    padding:14px;
+
+    border:1px solid #ddd;
+
+    border-radius:10px;
+
+    outline:none;
+
+    transition:.3s;
+
+}
+
+.grupo input:focus,
+.grupo textarea:focus,
+.grupo select:focus{
+
+    border-color:#ff9800;
+
+}
+
+button{
+
+    background:#ff9800;
+
+    color:white;
+
+    border:none;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#f57c00;
+
+}
+
+
+/* ==========================
+   TABLAS
+========================== */
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    margin-top:20px;
+
+    background:white;
+
+}
+
+thead{
+
+    background:#ff9800;
+
+    color:white;
+
+}
+
+th{
+
+    padding:15px;
+
+    text-align:left;
+
+    font-size:15px;
+
+}
+
+td{
+
+    padding:15px;
+
+    border-bottom:1px solid #eee;
+
+    vertical-align:middle;
+
+}
+
+tbody tr{
+
+    transition:.3s;
+
+}
+
+tbody tr:hover{
+
+    background:#fafafa;
+
+}
+
+/* ==========================
+   IMAGEN PRODUCTO
+========================== */
+
+.producto-img{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:10px;
+
+    object-fit:cover;
+
+    border:2px solid #ddd;
+
+}
+
+/* ==========================
+   BOTONES
+========================== */
+
+.btn{
+
+    border:none;
+
+    padding:10px 15px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    color:white;
+
+    margin-right:5px;
+
+    transition:.3s;
+
+}
+
+.btn-editar{
+
+    background:#2196f3;
+
+}
+
+.btn-editar:hover{
+
+    background:#1976d2;
+
+}
+
+.btn-eliminar{
+
+    background:#f44336;
+
+}
+
+.btn-eliminar:hover{
+
+    background:#d32f2f;
+
+}
+
+.btn-guardar{
+
+    background:#4caf50;
+
+}
+
+.btn-guardar:hover{
+
+    background:#388e3c;
+
+}
+
+/* ==========================
+   ESTADOS PEDIDOS
+========================== */
+
+.estado{
+
+    padding:8px 14px;
+
+    border-radius:20px;
+
+    color:white;
+
+    font-size:13px;
+
+    font-weight:bold;
+
+    display:inline-block;
+
+}
+
+.pendiente{
+
+    background:#ff9800;
+
+}
+
+.preparando{
+
+    background:#2196f3;
+
+}
+
+.camino{
+
+    background:#9c27b0;
+
+}
+
+.entregado{
+
+    background:#4caf50;
+
+}
+
+.cancelado{
+
+    background:#f44336;
+
+}
+
+/* ==========================
+   SELECT ESTADO
+========================== */
+
+.estado-select{
+
+    padding:8px;
+
+    border-radius:8px;
+
+    border:1px solid #ddd;
+
+}
+
+/* ==========================
+   SCROLL TABLAS
+========================== */
+
+.panel{
+
+    overflow-x:auto;
+
+}
+
+/* ==========================
+   BARRA SUPERIOR
+========================== */
+
+header{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+}
+
+/* ==========================
+   TARJETAS EFECTO
+========================== */
+
+.card{
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+
+}
+
+/* ==========================
+   ANIMACIONES
+========================== */
+
+@keyframes aparecer{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.panel{
+
+    animation:aparecer .5s ease;
+
+}
+
+/* ==========================
+   RESPONSIVE TABLET
+========================== */
+
+@media(max-width:1000px){
+
+.sidebar{
+
+width:80px;
+
+}
+
+.logo h2,
+.logo p,
+.sidebar span{
+
+display:none;
+
+}
+
+.contenido{
+
+margin-left:80px;
+
+width:calc(100% - 80px);
+
+}
+
+}
+
+/* ==========================
+   RESPONSIVE CELULAR
+========================== */
+
+@media(max-width:700px){
+
+body{
+
+display:block;
+
+}
+
+.sidebar{
+
+position:relative;
+
+width:100%;
+
+min-height:auto;
+
+}
+
+.contenido{
+
+margin-left:0;
+
+width:100%;
+
+padding:15px;
+
+}
+
+.cards{
+
+grid-template-columns:1fr;
+
+}
+
+table{
+
+font-size:13px;
+
+}
+
+button{
+
+width:100%;
+
+margin-top:5px;
+
+}
+
+td{
+
+padding:10px;
+
+}
+
+}
+
+/* ==========================
+   FIN DEL CSS
+========================== */
+.producto-imagen img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:10px;
+}
